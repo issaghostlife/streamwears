@@ -27,7 +27,8 @@ TestFlight shows the builds currently available to your account. Older notes bel
 
 ## Android
 
-[Android notes and download archive](android/README.md)
+- **3.9.7 (26)** is available on [Google Play](https://play.google.com/store/apps/details?id=com.streamwear.app). [Read the notes](android/3.9.7.md).
+- [Android notes and download archive](android/README.md)
 
 ## Adding future notes
 
