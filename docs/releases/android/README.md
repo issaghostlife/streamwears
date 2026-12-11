@@ -8,6 +8,7 @@ These are historical Android beta notes. Consult each release page for its avail
 
 | Version | Notes | Release and downloads |
 | --- | --- | --- |
+| 3.9.7 (26) | [Notes](3.9.7.md) | [Google Play](https://play.google.com/store/apps/details?id=com.streamwear.app) |
 | 3.7.1 | [Notes](3.7.1.md) | [Release](https://github.com/issaghostlife/streamwears/releases/tag/android-v3.7.1) |
 | 3.7 | [Withdrawn build notes](3.7.md) | Use the replacement described in the notes |
 | 3.6 | [Notes](3.6.md) | [Release](https://github.com/issaghostlife/streamwears/releases/tag/android-v3.6) |
