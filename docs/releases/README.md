@@ -6,6 +6,7 @@ The [App Store release](https://apps.apple.com/app/id6815077840) supports compat
 
 TestFlight shows the builds currently available to your account. Older notes below describe their original releases and may not reflect the latest app.
 
+- [3.6 (54) release notes](ios/3.6-54.md)
 - [3.3 (46)](ios/3.3-46.md)
 - [3.3 (43)](ios/3.3-43.md) · Available in external TestFlight
 - [3.3 (34)](ios/3.3-34.md) · Earlier external beta
@@ -21,6 +22,7 @@ TestFlight shows the builds currently available to your account. Older notes bel
 
 ## iPhone / App Store
 
+- [3.6 (55) release notes](ios/3.6-55.md)
 - **3.4** added direct camera selection for compatible Meta glasses and improved app performance and reliability. [View on the App Store](https://apps.apple.com/app/id6815077840).
 
 - [3.2 (25)](ios/3.2-25.md)
