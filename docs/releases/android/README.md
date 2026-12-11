@@ -2,6 +2,8 @@
 
 [Back to all release notes](../README.md) · [Streamwears](../../../README.md)
 
+**Get the latest public Android version from [Google Play](https://play.google.com/store/apps/details?id=com.streamwear.app).** Open the listing on your Android device and tap **Update** if it appears. Google Play supplies the current version available to your account and device.
+
 These are historical Android beta notes. Consult each release page for its available downloads and original setup instructions; the archive does not promise that an older APK is the current build.
 
 | Version | Notes | Release and downloads |
