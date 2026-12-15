@@ -22,6 +22,7 @@ TestFlight shows the builds currently available to your account. Older notes bel
 
 ## iPhone / App Store
 
+- [3.6.1 (2) release notes](ios/3.6.1-2.md) · Submitted for App Review
 - [3.6 (55) release notes](ios/3.6-55.md)
 - **3.4** added direct camera selection for compatible Meta glasses and improved app performance and reliability. [View on the App Store](https://apps.apple.com/app/id6815077840).
 
