@@ -6,11 +6,12 @@ The [App Store release](https://apps.apple.com/app/id6815077840) supports compat
 
 TestFlight shows the builds currently available to your account. Older notes below describe their original releases and may not reflect the latest app.
 
+- [3.6.2 (1) TestFlight notes](ios/3.6.2-1.md)
 - [3.6 (54) release notes](ios/3.6-54.md)
 - [3.3 (46)](ios/3.3-46.md)
-- [3.3 (43)](ios/3.3-43.md) · Available in external TestFlight
+- [3.3 (43)](ios/3.3-43.md)
 - [3.3 (34)](ios/3.3-34.md) · Earlier external beta
-- [3.1.1 (29)](ios/3.1.1-29.md) · Uploaded to TestFlight; processing
+- [3.1.1 (29)](ios/3.1.1-29.md)
 - [3.1.1 (26)](ios/3.1.1-26.md) · [GitHub release](https://github.com/issaghostlife/streamwears/releases/tag/ios-3.1.1-26)
 - [3.1.1 (24)](ios/3.1.1-24.md)
 - [3.1.1 (22)](ios/3.1.1-22.md)
@@ -22,7 +23,7 @@ TestFlight shows the builds currently available to your account. Older notes bel
 
 ## iPhone / App Store
 
-- [3.6.1 (2) release notes](ios/3.6.1-2.md) · Submitted for App Review
+- [3.6.1 (2) release notes](ios/3.6.1-2.md) · [Available on the App Store](https://apps.apple.com/app/id6815077840)
 - [3.6 (55) release notes](ios/3.6-55.md)
 - **3.4** added direct camera selection for compatible Meta glasses and improved app performance and reliability. [View on the App Store](https://apps.apple.com/app/id6815077840).
 
