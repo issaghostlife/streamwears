@@ -6,6 +6,7 @@ The [App Store release](https://apps.apple.com/app/id6815077840) supports compat
 
 TestFlight shows the builds currently available to your account. Older notes below describe their original releases and may not reflect the latest app.
 
+- [3.6.2 (5) TestFlight notes](ios/3.6.2-5.md)
 - [3.6.2 (4) TestFlight notes](ios/3.6.2-4.md)
 - [3.6.2 (1) TestFlight notes](ios/3.6.2-1.md)
 - [3.6 (54) release notes](ios/3.6-54.md)
